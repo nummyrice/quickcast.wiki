@@ -21,11 +21,20 @@ All of the tables will have createdAt and updatedAt attributes containing timest
 |birthday|date|not null|
 |biography|text||
 |workHistory|integer|FK|
+|photo|string||
+|website|string||
 
 **Acting Gigs**
 |Gigs|Data Type|Details|
 |-|-|-|
 |ID|integer|PK not null|
+|userId| integer| FK not null|
+|companyId|integer| FK not null|
+|description|text|not null|
+|rehearselProductionDates|date|not null|
+|compensationDetails|text|not null|
+|location|string|not null|
+|tags|array||
 
 
 **Company Portfolios**
@@ -34,16 +43,31 @@ All of the tables will have createdAt and updatedAt attributes containing timest
 |ID|integer|PK not null|
 |phoneNumber|string|not null|
 |companyProfile|text||
-|gigHistory|integer|FK|
+|image|string||
+|website|string||
 
+**Company Gig History**
+|Gig History |Data Type|Details|
+|-|-|-|
+|ID|integer|PK not null|
+|companyId|integer|FK not null|
+|gigId|integer|FK not null|
+
+**Actor Role History**
+|Gig History |Data Type|Details|
+|-|-|-|
+|ID|integer|PK not null|
+|userId|integer|FK not null|
+|roleId|integer|FK not null|
 
 **Gig Roles**
 |Gig Roles|Data Type|Details|
 |-|-|-|
 |ID|integer|PK not null|
+|gigId|integer|FK not null|
 |title|string|not null|
 |gender|integer|FK not null|
-|age range|integer|not null|
+|ageRange|integer|not null|
 |description|text||
 
 
@@ -51,20 +75,15 @@ All of the tables will have createdAt and updatedAt attributes containing timest
 |Gender|Data Type|Details|
 |-|-|-|
 |ID|integer|PK not null|
-|male|string|not null|
-|female|string|not null|
-|male/female|string|not null|
+|gender|string|not null|
 
 
 **Gig Types**
 |Gig Types|Data Type|Details|
 |-|-|-|
 |ID|integer|PK not null|
-|Actor|string|unique not null|
-|Voiceover Artist|string|unique not null|
-|Model|string|unique not null|
-|Influencer|string|unique not null|
-|Other|string|unique not null|
+|name|string|unique not null|
+
 
 
 **Tags**
