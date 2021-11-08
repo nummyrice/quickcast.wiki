@@ -33,6 +33,7 @@ All of the tables will have createdAt and updatedAt attributes containing timest
 |rehearselProductionDates|date|not null|
 |compensationDetails|text|not null|
 |location|string|not null|
+|gigTypeId|int|FK not null|
 |tags|array||
 
 
@@ -66,7 +67,7 @@ All of the tables will have createdAt and updatedAt attributes containing timest
 |ID|integer|PK not null|
 |gigId|integer|FK not null|
 |title|string|not null|
-|gender|integer|FK not null|
+|genderId|integer|FK not null|
 |ageRange|integer|not null|
 |description|text||
 
