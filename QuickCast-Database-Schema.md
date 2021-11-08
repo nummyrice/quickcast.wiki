@@ -93,3 +93,4 @@ Can generate tags that will be associated with roles, actors, companies etc.
 |-|-|-|
 |ID|integer|PK not null|
 |name|string|unique not null|
+
