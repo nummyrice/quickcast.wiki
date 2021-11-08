@@ -1,3 +1,4 @@
+    QuickCast is a casting platform for actors to find acting gigs and casting director to advertise gigs.
 1. ### Create a user account with a username, email and password. Set account type to company or actor.
 * Login with user credentials and have your session persist for 24 hours
 * Based on your account type you can do the following:
