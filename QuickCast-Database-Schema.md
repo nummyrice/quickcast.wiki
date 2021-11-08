@@ -40,6 +40,7 @@ All of the tables will have createdAt and updatedAt attributes containing timest
 |Company Portfolios |Data Type|Details|
 |-|-|-|
 |ID|integer|PK not null|
+|userId|integer|FK not null|
 |phoneNumber|string|not null|
 |companyProfile|text||
 |image|string||
