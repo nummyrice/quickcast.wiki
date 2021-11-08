@@ -20,7 +20,6 @@ All of the tables will have createdAt and updatedAt attributes containing timest
 |phoneNumber|string|not null|
 |birthday|date|not null|
 |biography|text||
-|workHistory|integer|FK|
 |photo|string||
 |website|string||
 
